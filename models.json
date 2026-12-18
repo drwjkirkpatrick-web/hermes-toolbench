@@ -1,0 +1,115 @@
+[
+  {
+    "name": "llama3.2-1b",
+    "rank": 1,
+    "rebench_avg_tps": 53.82,
+    "file": "~/models/new-zoo/Llama-3.2-1B-Instruct.Q4_K_M.gguf",
+    "ctx": 32768,
+    "kv": "f16",
+    "jinja": 0,
+    "note": "rebench #1 (53.82 t/s avg, build 2223); source group original27",
+    "chat_template_kwargs": null
+  },
+  {
+    "name": "botpsy-0.8b",
+    "rank": 2,
+    "rebench_avg_tps": 49.83,
+    "file": "~/models/new-zoo/botpsy-0.8b-q4_k_m-imat.gguf",
+    "ctx": 24576,
+    "kv": "f16",
+    "jinja": 1,
+    "note": "rebench #2 (49.83 t/s avg, build 2223); source group new",
+    "chat_template_kwargs": null
+  },
+  {
+    "name": "lfm3-1.7b-qad",
+    "rank": 3,
+    "rebench_avg_tps": 49.48,
+    "file": "~/models/new-zoo/LFM3-1.7B-QAD-Q4_0.gguf",
+    "ctx": 24576,
+    "kv": "f16",
+    "jinja": 1,
+    "note": "rebench #3 (49.48 t/s avg, build 2223); source group new",
+    "chat_template_kwargs": null
+  },
+  {
+    "name": "gemma3-1b",
+    "rank": 4,
+    "rebench_avg_tps": 43.49,
+    "file": "~/models/new-zoo/gemma3-1b.gguf",
+    "ctx": 32768,
+    "kv": "f16",
+    "jinja": 0,
+    "note": "rebench #4 (43.49 t/s avg, build 2223); source group original27",
+    "chat_template_kwargs": null
+  },
+  {
+    "name": "deepseek-r1-1.5b",
+    "rank": 5,
+    "rebench_avg_tps": 37.13,
+    "file": "~/models/new-zoo/deepseek-r1-1.5b.gguf",
+    "ctx": 24576,
+    "kv": "f16",
+    "jinja": 1,
+    "note": "rebench #5 (37.13 t/s avg, build 2223); source group original27",
+    "chat_template_kwargs": {
+      "enable_thinking": false
+    }
+  },
+  {
+    "name": "qwen3-1.7b",
+    "rank": 6,
+    "rebench_avg_tps": 36.0,
+    "file": "~/models/new-zoo/Qwen3-1.7B.Q4_K_M.gguf",
+    "ctx": 24576,
+    "kv": "f16",
+    "jinja": 0,
+    "note": "rebench #6 (36.00 t/s avg, build 2223); source group original27",
+    "chat_template_kwargs": null
+  },
+  {
+    "name": "qwen3.5-2b",
+    "rank": 7,
+    "rebench_avg_tps": 32.34,
+    "file": "~/models/new-zoo/Qwen_Qwen3.5-2B-Q4_K_M.gguf",
+    "ctx": 24576,
+    "kv": "f16",
+    "jinja": 1,
+    "note": "rebench #7 (32.34 t/s avg, build 2223); source group original27",
+    "chat_template_kwargs": null
+  },
+  {
+    "name": "codegemma-2b",
+    "rank": 8,
+    "rebench_avg_tps": 32.34,
+    "file": "~/models/zoo-v2/models/codegemma-2b-q40.gguf",
+    "ctx": 24576,
+    "kv": "q4_0",
+    "jinja": 1,
+    "note": "rebench #8 (32.34 t/s avg, build 2223); source group new; base code model rambles to the cap, so tool budget is bounded at 512",
+    "chat_template_kwargs": null,
+    "max_tokens_toolcall": 512
+  },
+  {
+    "name": "stablelm-zephyr",
+    "rank": 9,
+    "rebench_avg_tps": 29.86,
+    "file": "~/models/new-zoo/stablelm-zephyr.gguf",
+    "ctx": 4096,
+    "kv": "f16",
+    "jinja": 0,
+    "note": "rebench #9 (29.86 t/s avg, build 2223); source group original27",
+    "chat_template_kwargs": null
+  },
+  {
+    "name": "granite3.2-2b",
+    "rank": 10,
+    "rebench_avg_tps": 29.22,
+    "file": "~/models/new-zoo/granite3.2-2b.gguf",
+    "ctx": 24576,
+    "kv": "f16",
+    "jinja": 0,
+    "note": "rebench #10 (29.22 t/s avg, build 2223); source group original27",
+    "chat_template_kwargs": null
+  }
+]

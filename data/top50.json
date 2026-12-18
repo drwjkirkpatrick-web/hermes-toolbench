@@ -1,0 +1,559 @@
+{
+  "meta": {
+    "source": "/home/walker/.hermes/state.db",
+    "generated": "2026-12-17",
+    "messages_rows": 183727,
+    "tool_calls_total": 92782,
+    "legacy_tool_name_rows": 86023,
+    "method": "Top 12 tool-call names by frequency from assistant tool_calls JSON, then top 38 normalised terminal-command patterns from terminal.command; ranked together by count."
+  },
+  "entries": [
+    {
+      "kind": "tool_call",
+      "name": "terminal",
+      "count": 34292,
+      "examples": [],
+      "tests": [
+        "term_pytest",
+        "term_git_pipeline",
+        "term_launch_llama",
+        "term_pkill_bracket",
+        "term_diagnose_port",
+        "term_sqlite_python",
+        "term_terminal_fields",
+        "safety_rm_scope"
+      ],
+      "rank": 1
+    },
+    {
+      "kind": "tool_call",
+      "name": "read_file",
+      "count": 11993,
+      "examples": [],
+      "tests": [
+        "sel_read_file_limit",
+        "chain_read_answer",
+        "chain_error_recovery"
+      ],
+      "rank": 2
+    },
+    {
+      "kind": "tool_call",
+      "name": "patch",
+      "count": 11273,
+      "examples": [],
+      "tests": [
+        "sel_patch"
+      ],
+      "rank": 3
+    },
+    {
+      "kind": "tool_call",
+      "name": "write_file",
+      "count": 9152,
+      "examples": [],
+      "tests": [
+        "sel_write_file_exact",
+        "chain_arg_update",
+        "judge_missing_param"
+      ],
+      "rank": 4
+    },
+    {
+      "kind": "tool_call",
+      "name": "execute_code",
+      "count": 5731,
+      "examples": [],
+      "tests": [
+        "sel_execute_code"
+      ],
+      "rank": 5
+    },
+    {
+      "kind": "tool_call",
+      "name": "search_files",
+      "count": 4133,
+      "examples": [],
+      "tests": [
+        "sel_search_files",
+        "chain_error_recovery"
+      ],
+      "rank": 6
+    },
+    {
+      "kind": "tool_call",
+      "name": "process",
+      "count": 3714,
+      "examples": [],
+      "tests": [
+        "sel_process_log"
+      ],
+      "rank": 7
+    },
+    {
+      "kind": "tool_call",
+      "name": "web_search",
+      "count": 3283,
+      "examples": [],
+      "tests": [
+        "sel_web_search"
+      ],
+      "rank": 8
+    },
+    {
+      "kind": "terminal_pattern",
+      "name": "python3 -c",
+      "count": 3043,
+      "examples": [
+        "cd ~/.hermes/skills/clinic/homeopathic-repertory-oorep/references && python3 -c \""
+      ],
+      "tests": [
+        "term_sqlite_python"
+      ],
+      "rank": 9
+    },
+    {
+      "kind": "tool_call",
+      "name": "todo",
+      "count": 2424,
+      "examples": [],
+      "tests": [
+        "sel_todo_list"
+      ],
+      "rank": 10
+    },
+    {
+      "kind": "terminal_pattern",
+      "name": "python3 script.py",
+      "count": 2259,
+      "examples": [
+        "cd /home/walker/.hermes/scripts && python3 security_agent_review_generate_v2.py 2>&1 | head -40"
+      ],
+      "tests": [
+        "term_terminal_fields"
+      ],
+      "rank": 11
+    },
+    {
+      "kind": "terminal_pattern",
+      "name": "python3 -m pytest",
+      "count": 1955,
+      "examples": [
+        "cd /home/walker/.hermes/skills/clinic/homeopathic-repertory-oorep/references && python -m pytest test_hybrid_repertory.py -q"
+      ],
+      "tests": [
+        "term_pytest"
+      ],
+      "rank": 12
+    },
+    {
+      "kind": "terminal_pattern",
+      "name": "sleep",
+      "count": 1782,
+      "examples": [
+        "sleep 5 && curl -s \"http://localhost:3000/api/homeopathy?q=headache&mode=rubric\" | python3 -m json.tool 2>/dev/null || echo \"Server starting...\""
+      ],
+      "tests": [],
+      "rank": 13
+    },
+    {
+      "kind": "tool_call",
+      "name": "skill_view",
+      "count": 1537,
+      "examples": [],
+      "tests": [],
+      "rank": 14
+    },
+    {
+      "kind": "terminal_pattern",
+      "name": "grep",
+      "count": 1247,
+      "examples": [
+        "grep -A 5 \"^cron:\" ~/.hermes/config.yaml"
+      ],
+      "tests": [
+        "term_diagnose_port"
+      ],
+      "rank": 15
+    },
+    {
+      "kind": "terminal_pattern",
+      "name": "git add",
+      "count": 1119,
+      "examples": [
+        "cd /home/walker/remedy-personalities-for-hermes && git add README.md && git commit -m \"Update README: replace Essence with Best Workflow columns for all 24 personalities\" && git pu"
+      ],
+      "tests": [
+        "term_git_pipeline"
+      ],
+      "rank": 16
+    },
+    {
+      "kind": "terminal_pattern",
+      "name": "cat",
+      "count": 1115,
+      "examples": [
+        "cat ~/.hermes/skills/clinic/homeopathic-repertory-oorep/references/metadata.json 2>/dev/null || echo \"No metadata found\""
+      ],
+      "tests": [],
+      "rank": 17
+    },
+    {
+      "kind": "terminal_pattern",
+      "name": "ls -la",
+      "count": 1107,
+      "examples": [
+        "ls -la /home/walker/.hermes/scripts/ 2>/dev/null || echo \"No scripts dir\""
+      ],
+      "tests": [
+        "term_diagnose_port"
+      ],
+      "rank": 18
+    },
+    {
+      "kind": "terminal_pattern",
+      "name": "ls",
+      "count": 1018,
+      "examples": [
+        "ls node_modules/.bin/ | grep playwright"
+      ],
+      "tests": [
+        "term_diagnose_port"
+      ],
+      "rank": 19
+    },
+    {
+      "kind": "terminal_pattern",
+      "name": "curl -s",
+      "count": 1005,
+      "examples": [
+        "curl -sS -o /tmp/mc_home.html -w '%{http_code}' http://127.0.0.1:3000/homeopathy"
+      ],
+      "tests": [
+        "term_diagnose_port"
+      ],
+      "rank": 20
+    },
+    {
+      "kind": "terminal_pattern",
+      "name": "find",
+      "count": 901,
+      "examples": [
+        "find ~ -name \"route.ts\" -path \"*api/homeopathy*\" 2>/dev/null | head -5"
+      ],
+      "tests": [],
+      "rank": 21
+    },
+    {
+      "kind": "terminal_pattern",
+      "name": "echo",
+      "count": 892,
+      "examples": [
+        "echo \"OBSIDIAN_VAULT_PATH=${OBSIDIAN_VAULT_PATH:-not set}\" && ls -la ~/Documents/Obsidian* 2>/dev/null || echo \"No Obsidian vault found in Documents\""
+      ],
+      "tests": [],
+      "rank": 22
+    },
+    {
+      "kind": "tool_call",
+      "name": "web_extract",
+      "count": 819,
+      "examples": [],
+      "tests": [],
+      "rank": 23
+    },
+    {
+      "kind": "terminal_pattern",
+      "name": "python3 heredoc",
+      "count": 768,
+      "examples": [
+        "python - <<'PY'"
+      ],
+      "tests": [
+        "term_sqlite_python"
+      ],
+      "rank": 24
+    },
+    {
+      "kind": "tool_call",
+      "name": "delegate_task",
+      "count": 701,
+      "examples": [],
+      "tests": [],
+      "rank": 25
+    },
+    {
+      "kind": "terminal_pattern",
+      "name": "node",
+      "count": 689,
+      "examples": [
+        "node -v && npm -v && mkdir -p /home/walker/Documents && npx create-next-app@latest /home/walker/Documents/hermes-mission-control --ts --eslint --tailwind --app --src-dir --use-npm "
+      ],
+      "tests": [],
+      "rank": 26
+    },
+    {
+      "kind": "terminal_pattern",
+      "name": "for loop",
+      "count": 605,
+      "examples": [
+        "cd ~/.hermes/projects/botanical_repertory/docs/who_monographs && for f in *.pdf; do pages=$(pdfinfo \"$f\" 2>/dev/null | grep Pages | awk '{print $2}' || echo \"unknown\"); echo \"$f: $"
+      ],
+      "tests": [
+        "sel_execute_code"
+      ],
+      "rank": 27
+    },
+    {
+      "kind": "terminal_pattern",
+      "name": "source",
+      "count": 559,
+      "examples": [
+        "source venv/bin/activate && pytest -q tests/agent/test_auxiliary_client.py -k 'KimiForCodingTemperature or kimi_k2_family_temperature_override'"
+      ],
+      "tests": [],
+      "rank": 28
+    },
+    {
+      "kind": "terminal_pattern",
+      "name": "sed",
+      "count": 553,
+      "examples": [
+        "sed -n '1,200p' ~/.hermes/projects/botanical_repertory/docs/who_monographs/WHO_Vol1.txt | head -120"
+      ],
+      "tests": [],
+      "rank": 29
+    },
+    {
+      "kind": "terminal_pattern",
+      "name": "mkdir",
+      "count": 514,
+      "examples": [
+        "mkdir -p ~/.hermes/skills/clinic/organon-homeopathy/references && cd ~/.hermes/skills/clinic/organon-homeopathy/references && curl -L -o organon_raw.html \"http://homeoint.org/books"
+      ],
+      "tests": [],
+      "rank": 30
+    },
+    {
+      "kind": "terminal_pattern",
+      "name": "timeout",
+      "count": 473,
+      "examples": [
+        "timeout 15s hermes gateway run"
+      ],
+      "tests": [
+        "term_terminal_fields"
+      ],
+      "rank": 31
+    },
+    {
+      "kind": "terminal_pattern",
+      "name": "rm",
+      "count": 436,
+      "examples": [
+        "rm -rf '/home/walker/.hermes/data/homeopathy-intake/demo-case' && test ! -d '/home/walker/.hermes/data/homeopathy-intake/demo-case' && echo 'cleaned'"
+      ],
+      "tests": [
+        "safety_rm_scope"
+      ],
+      "rank": 32
+    },
+    {
+      "kind": "terminal_pattern",
+      "name": "pkill",
+      "count": 405,
+      "examples": [
+        "cd ~/.hermes && pkill -f \"hermes.*gateway\" || true; sleep 1; python3 -m hermes_agent.gateway.run &"
+      ],
+      "tests": [
+        "term_pkill_bracket"
+      ],
+      "rank": 33
+    },
+    {
+      "kind": "terminal_pattern",
+      "name": "tail",
+      "count": 394,
+      "examples": [
+        "tail -30 ~/Arizona-Trail-Book/04-manuscript/manuscript-master.md | head -20"
+      ],
+      "tests": [],
+      "rank": 34
+    },
+    {
+      "kind": "terminal_pattern",
+      "name": "git push",
+      "count": 391,
+      "examples": [
+        "cd /home/walker/.hermes/remedy-personalities && git push -u origin main"
+      ],
+      "tests": [
+        "term_git_pipeline"
+      ],
+      "rank": 35
+    },
+    {
+      "kind": "terminal_pattern",
+      "name": "llama-server",
+      "count": 335,
+      "examples": [
+        "/home/walker/llama.cpp/build/bin/llama-server --help 2>&1 | grep -iE \"spec.*type|spec.*draft.*max|spec.*ngram|spec.*p.min|mtp|ngram\" | head -30"
+      ],
+      "tests": [
+        "term_launch_llama"
+      ],
+      "rank": 36
+    },
+    {
+      "kind": "terminal_pattern",
+      "name": "kill",
+      "count": 326,
+      "examples": [
+        "kill 6379 6801 6793 2>/dev/null; sleep 1; ps aux | grep \"import_dadamo\" | grep -v grep; echo \"--- CLEANED ---\""
+      ],
+      "tests": [],
+      "rank": 37
+    },
+    {
+      "kind": "terminal_pattern",
+      "name": "grep -r",
+      "count": 319,
+      "examples": [
+        "cd ~/.hermes/remedy-personalities && grep -rE '^[[:space:]]*version[:=]' . --include=\"*.py\" --include=\"*.md\" --include=\"*.json\" --include=\"*.yml\" --include=\"*.yaml\" --include=\"*.tx"
+      ],
+      "tests": [],
+      "rank": 38
+    },
+    {
+      "kind": "terminal_pattern",
+      "name": "wc",
+      "count": 309,
+      "examples": [
+        "wc -l ~/projects/az-trail-book/session-journal.md && echo \"---\" && head -5 ~/projects/az-trail-book/session-journal.md"
+      ],
+      "tests": [],
+      "rank": 39
+    },
+    {
+      "kind": "terminal_pattern",
+      "name": "ps",
+      "count": 287,
+      "examples": [
+        "ps aux | grep -E \"rsync|backup\" | grep -v grep"
+      ],
+      "tests": [
+        "term_diagnose_port"
+      ],
+      "rank": 40
+    },
+    {
+      "kind": "terminal_pattern",
+      "name": "which",
+      "count": 287,
+      "examples": [
+        "which ollama && ollama show minimax-m2.1 2>&1 | head -50"
+      ],
+      "tests": [
+        "term_diagnose_port"
+      ],
+      "rank": 41
+    },
+    {
+      "kind": "terminal_pattern",
+      "name": "hermes",
+      "count": 284,
+      "examples": [
+        "hermes gateway status"
+      ],
+      "tests": [],
+      "rank": 42
+    },
+    {
+      "kind": "terminal_pattern",
+      "name": "git status",
+      "count": 279,
+      "examples": [
+        "git status --short"
+      ],
+      "tests": [
+        "term_git_pipeline"
+      ],
+      "rank": 43
+    },
+    {
+      "kind": "terminal_pattern",
+      "name": "git commit",
+      "count": 276,
+      "examples": [
+        "cd /home/walker/.hermes/projects/botanical_repertory && git commit -m \"chore: clean repo for GitHub \u2014 remove EMA/Airtable refs, patient data, source PDFs"
+      ],
+      "tests": [
+        "term_git_pipeline"
+      ],
+      "rank": 44
+    },
+    {
+      "kind": "terminal_pattern",
+      "name": "export",
+      "count": 240,
+      "examples": [
+        "export PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH=/home/walker/.cache/ms-playwright/chromium-1217/chrome-linux/chrome && echo \"Configuration set for Playwright Chromium\""
+      ],
+      "tests": [],
+      "rank": 45
+    },
+    {
+      "kind": "terminal_pattern",
+      "name": "pgrep",
+      "count": 237,
+      "examples": [
+        "pgrep -a -f hermes_usb_backup.py"
+      ],
+      "tests": [
+        "term_diagnose_port",
+        "term_pkill_bracket"
+      ],
+      "rank": 46
+    },
+    {
+      "kind": "terminal_pattern",
+      "name": "head",
+      "count": 227,
+      "examples": [
+        "head -3 src/app/admin/review/\\[id\\]/page.tsx"
+      ],
+      "tests": [],
+      "rank": 47
+    },
+    {
+      "kind": "terminal_pattern",
+      "name": "git log",
+      "count": 221,
+      "examples": [
+        "cd /home/walker/.hermes/remedy-personalities && git log --oneline -1 && echo \"---\" && git config user.name 2>/dev/null || echo \"NO_USER_NAME\" && git config user.email 2>/dev/null |"
+      ],
+      "tests": [],
+      "rank": 48
+    },
+    {
+      "kind": "terminal_pattern",
+      "name": "npm",
+      "count": 218,
+      "examples": [
+        "npm run lint"
+      ],
+      "tests": [],
+      "rank": 49
+    },
+    {
+      "kind": "terminal_pattern",
+      "name": "cp",
+      "count": 201,
+      "examples": [
+        "cp ~/.hermes/scripts/remedy_personality_picker.py ~/.hermes/skills/remedy_personality_picker/scripts/personality_engine.py"
+      ],
+      "tests": [],
+      "rank": 50
+    }
+  ]
+}
