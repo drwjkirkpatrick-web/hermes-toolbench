@@ -21,10 +21,11 @@ they emit, with a graded quality review.
 - [x] Full 10-model run complete (21 cases each; 2048-token tool budget; codegemma 512; stablelm capped by 4K ctx)
 - [x] Graded review generated: lfm3-1.7b-qad B+ 0.849 leads; four models fail the contract
 - [x] README results table + key findings filled
+- [x] Committed and pushed to `drwjkirkpatrick-web/hermes-toolbench` (main, SHA verified)
 - [x] README, METHODOLOGY, LICENSE, Project_state
 
 ### In Progress
-- [ ] Commit and push to `drwjkirkpatrick-web/hermes-toolbench`
+- none
 
 ### Not Started
 - [ ] Optional v1.1: longer multi-turn loops, shell AST matching, skill_view/web_extract cases
@@ -44,7 +45,7 @@ they emit, with a graded quality review.
 - llama.cpp returns HTTP 500 "peg-native format" on some malformed tool calls; counted as a failed case (`request_error`), not dropped.
 
 ## 5. Next Step
-Push the committed repo and verify the remote SHA matches local HEAD.
+Optional v1.1 backlog: longer multi-turn loops, shell AST matching, skill_view/web_extract cases.
 
 ## 6. Environment & Tooling Notes
 - Runtime: `/usr/bin/python3.10`, stdlib only
